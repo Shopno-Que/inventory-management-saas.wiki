@@ -1,3 +1,5 @@
+<img width="1111" height="899" alt="Untitled" src="https://github.com/user-attachments/assets/0f63393a-6f33-48d2-9cc1-076343a45bfa" />
+
 ### 1: Registration → Profile page
 
 We should test:
